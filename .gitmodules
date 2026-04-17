@@ -12,7 +12,7 @@
 [submodule "OmicScan"]
 	path = OmicScan
 	url = https://github.com/SATVILab/OmicScan
-	branch = *release
+	branch = v1.0.1
 [submodule "UtilsCompassSV"]
 	path = UtilsCompassSV
 	url = https://github.com/SATVILab/UtilsCompassSV
