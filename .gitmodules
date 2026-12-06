@@ -37,4 +37,4 @@
 [submodule "projr"]
 	path = projr
 	url = https://github.com/SATVILab/projr
-	branch = v0.18.1
+	branch = v0.19.0
