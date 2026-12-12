@@ -38,5 +38,9 @@
   {
     "package": "stimgate",
     "releasetag": true
+  },
+  {
+    "package": "UtilsFlowSOMSV",
+    "releasetag": true
   }
 ]

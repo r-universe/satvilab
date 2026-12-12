@@ -26,6 +26,10 @@
 	path = UtilsFaustSV
 	url = https://github.com/SATVILab/UtilsFaustSV
 	branch = v1.2.2
+[submodule "UtilsFlowSOMSV"]
+	path = UtilsFlowSOMSV
+	url = https://github.com/SATVILab/UtilsFlowSOMSV
+	branch = *release
 [submodule "UtilsGGSV"]
 	path = UtilsGGSV
 	url = https://github.com/SATVILab/UtilsGGSV
