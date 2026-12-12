@@ -25,6 +25,7 @@
 [submodule "UtilsFaustSV"]
 	path = UtilsFaustSV
 	url = https://github.com/SATVILab/UtilsFaustSV
+	branch = *release
 [submodule "UtilsGGSV"]
 	path = UtilsGGSV
 	url = https://github.com/SATVILab/UtilsGGSV
@@ -37,3 +38,7 @@
 	path = simcyto
 	url = https://github.com/SATVILab/simcyto
 	branch = v0.99.0
+[submodule "stimgate"]
+	path = stimgate
+	url = https://github.com/SATVILab/stimgate
+	branch = *release

@@ -12,6 +12,10 @@
     "releasetag": true
   },
   {
+    "package": "UtilsFaustSV",
+    "releasetag": true
+  },
+  {
     "package": "UtilsCytoRSV",
     "releasetag": true
   },
@@ -29,6 +33,10 @@
   },
   {
     "package": "simcyto",
+    "releasetag": true
+  },
+  {
+    "package": "stimgate",
     "releasetag": true
   }
 ]
