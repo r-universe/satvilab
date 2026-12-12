@@ -10,6 +10,10 @@
 	path = DataTidyACSClinical
 	url = https://github.com/SATVILab/DataTidyACSClinical
 	branch = archive
+[submodule "DataTidyACSSinghania"]
+	path = DataTidyACSSinghania
+	url = https://github.com/SATVILab/DataTidyACSSinghania-release
+	branch = *release
 [submodule "MIMOSA"]
 	path = MIMOSA
 	url = https://github.com/bioc/MIMOSA
