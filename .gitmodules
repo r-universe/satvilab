@@ -13,7 +13,7 @@
 [submodule "DataTidyACSSinghania"]
 	path = DataTidyACSSinghania
 	url = https://github.com/SATVILab/DataTidyACSSinghania-release
-	branch = *release
+	branch = v0.2.0
 [submodule "MIMOSA"]
 	path = MIMOSA
 	url = https://github.com/bioc/MIMOSA
