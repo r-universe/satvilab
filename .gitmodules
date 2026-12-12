@@ -10,10 +10,6 @@
 	path = DataTidyACSClinical
 	url = https://github.com/SATVILab/DataTidyACSClinical
 	branch = archive
-[submodule "OmicScan"]
-	path = OmicScan
-	url = https://github.com/SATVILab/OmicScan
-	branch = v1.0.1
 [submodule "UtilsCompassSV"]
 	path = UtilsCompassSV
 	url = https://github.com/SATVILab/UtilsCompassSV
@@ -37,3 +33,7 @@
 	path = projr
 	url = https://github.com/SATVILab/projr
 	branch = v0.23.3
+[submodule "simcyto"]
+	path = simcyto
+	url = https://github.com/SATVILab/simcyto
+	branch = *release
