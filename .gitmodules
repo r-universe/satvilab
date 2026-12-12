@@ -2,6 +2,10 @@
 	path = .registry
 	url = https://github.com/satvilab/satvilab.r-universe.dev
 	branch = HEAD
+[submodule "COMPASS"]
+	path = COMPASS
+	url = https://github.com/MiguelRodo/COMPASS
+	branch = 5df1241889a3fb5875354c4fa732fbae806a9605
 [submodule "DataTidy19RodoVaccComp"]
 	path = DataTidy19RodoVaccComp
 	url = https://github.com/SATVILab/DataTidy19RodoVaccComp
