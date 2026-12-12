@@ -29,7 +29,7 @@
 [submodule "UtilsFlowSOMSV"]
 	path = UtilsFlowSOMSV
 	url = https://github.com/SATVILab/UtilsFlowSOMSV
-	branch = *release
+	branch = v0.1.0
 [submodule "UtilsGGSV"]
 	path = UtilsGGSV
 	url = https://github.com/SATVILab/UtilsGGSV
