@@ -36,4 +36,4 @@
 [submodule "simcyto"]
 	path = simcyto
 	url = https://github.com/SATVILab/simcyto
-	branch = *release
+	branch = v0.99.0
