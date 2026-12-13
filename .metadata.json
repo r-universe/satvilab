@@ -46,5 +46,21 @@
   {
     "package": "UtilsFlowSOMSV",
     "releasetag": true
+  },
+  {
+    "package": "DataTidyGelaDURT",
+    "releasetag": true
+  },
+  {
+    "package": "DataTidyACSSoma",
+    "releasetag": true
+  },
+  {
+    "package": "DataTidyACSRISK6",
+    "releasetag": true
+  },
+  {
+    "package": "DataTidy24TBVaccSexDiff",
+    "releasetag": true
   }
 ]

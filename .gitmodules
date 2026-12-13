@@ -10,6 +10,10 @@
 	path = DataTidy19RodoVaccComp
 	url = https://github.com/SATVILab/DataTidy19RodoVaccComp
 	branch = v1.9.2
+[submodule "DataTidy24TBVaccSexDiff"]
+	path = DataTidy24TBVaccSexDiff
+	url = https://github.com/SATVILab/DataTidy24TBVaccSexDiff
+	branch = *release
 [submodule "DataTidyACSClinical"]
 	path = DataTidyACSClinical
 	url = https://github.com/SATVILab/DataTidyACSClinical
@@ -30,6 +34,10 @@
 	path = DataTidyGelaDURT
 	url = https://github.com/SATVILab/DataTidyGelaDURT
 	branch = e410615662d6a350490dc6d0a22c349f7bd20892
+[submodule "DataTidyRodo"]
+	path = DataTidyRodo
+	url = https://github.com/MiguelRodo/DataTidyRodo
+	branch = 39edf409fcced9f8d9cb116e41d125169a90acbf
 [submodule "MIMOSA"]
 	path = MIMOSA
 	url = https://github.com/bioc/MIMOSA
