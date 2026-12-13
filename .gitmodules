@@ -20,7 +20,7 @@
 	branch = 83527323aad8eee30c9b29c8d14349e5e8cecec8
 [submodule "DataTidyACSSinghania"]
 	path = DataTidyACSSinghania
-	url = https://github.com/SATVILab/DataTidyACSSinghania-release
+	url = https://github.com/SATVILab/DataTidyACSSinghania
 	branch = v0.2.1
 [submodule "DataTidyACSSoma"]
 	path = DataTidyACSSoma
