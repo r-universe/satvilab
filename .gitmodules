@@ -77,7 +77,7 @@
 [submodule "projr"]
 	path = projr
 	url = https://github.com/SATVILab/projr
-	branch = v0.25.2
+	branch = v0.26.0
 [submodule "scamp"]
 	path = scamp
 	url = https://github.com/RGLab/scamp
