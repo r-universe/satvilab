@@ -45,23 +45,23 @@
 [submodule "UtilsCytoRSV"]
 	path = UtilsCytoRSV
 	url = https://github.com/SATVILab/UtilsCytoRSV
-	branch = v0.1.5
+	branch = v0.2.1
 [submodule "UtilsDataRSV"]
 	path = UtilsDataRSV
 	url = https://github.com/SATVILab/UtilsDataRSV
-	branch = v0.1.0
+	branch = v0.1.1
 [submodule "UtilsFaustSV"]
 	path = UtilsFaustSV
 	url = https://github.com/SATVILab/UtilsFaustSV
-	branch = v1.2.2
+	branch = v1.2.3
 [submodule "UtilsFlowSOMSV"]
 	path = UtilsFlowSOMSV
 	url = https://github.com/SATVILab/UtilsFlowSOMSV
-	branch = v0.1.0
+	branch = v0.1.1
 [submodule "UtilsGGSV"]
 	path = UtilsGGSV
 	url = https://github.com/SATVILab/UtilsGGSV
-	branch = v0.11.3
+	branch = v0.12.0
 [submodule "faust"]
 	path = faust
 	url = https://github.com/SATVILab/faust
@@ -69,7 +69,7 @@
 [submodule "projr"]
 	path = projr
 	url = https://github.com/SATVILab/projr
-	branch = v0.23.3
+	branch = v0.25.1
 [submodule "scamp"]
 	path = scamp
 	url = https://github.com/RGLab/scamp
