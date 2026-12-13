@@ -41,7 +41,7 @@
 [submodule "UtilsCompassSV"]
 	path = UtilsCompassSV
 	url = https://github.com/SATVILab/UtilsCompassSV
-	branch = v0.1.7
+	branch = v0.1.8
 [submodule "UtilsCytoRSV"]
 	path = UtilsCytoRSV
 	url = https://github.com/SATVILab/UtilsCytoRSV
