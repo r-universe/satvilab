@@ -14,10 +14,22 @@
 	path = DataTidyACSClinical
 	url = https://github.com/SATVILab/DataTidyACSClinical
 	branch = archive
+[submodule "DataTidyACSRISK6"]
+	path = DataTidyACSRISK6
+	url = https://github.com/SATVILab/DataTidyACSRISK6
+	branch = 83527323aad8eee30c9b29c8d14349e5e8cecec8
 [submodule "DataTidyACSSinghania"]
 	path = DataTidyACSSinghania
 	url = https://github.com/SATVILab/DataTidyACSSinghania-release
 	branch = v0.2.1
+[submodule "DataTidyACSSoma"]
+	path = DataTidyACSSoma
+	url = https://github.com/SATVILab/DataTidyACSSoma
+	branch = 9a819553465e9e2281e6a1cfc93875e97a03b71c
+[submodule "DataTidyGelaDURT"]
+	path = DataTidyGelaDURT
+	url = https://github.com/SATVILab/DataTidyGelaDURT
+	branch = e410615662d6a350490dc6d0a22c349f7bd20892
 [submodule "MIMOSA"]
 	path = MIMOSA
 	url = https://github.com/bioc/MIMOSA
